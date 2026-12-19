@@ -22,12 +22,18 @@ Merged pull requests in projects I do not own.
 | [Apache Iggy](https://github.com/apache/iggy/pull/4716) | Multi-tenant Go producer and consumer example | 5.5k | Nov 2026 |
 | [Neo.mjs](https://github.com/neomjs/neo/pulls?q=is%3Apr+author%3Achaitanya-y20+is%3Amerged) | Four fixes: worker context roots, dialog hover, dock ordering | 3.4k | Nov 2026 |
 
-## Live project
+## Things I build and run
 
-**[Cricket clip search](https://app-alpha-nine-64.vercel.app)** searches every clip
-published on bcci.tv, iplt20.com and wplt20.com by player, match, year or category.
-React and Tailwind, with the index built for browser-side search so nothing needs a
-server. The source is private.
+**[Cricshelf](https://www.cricshelf.com)** searches every clip published by the BCCI,
+the IPL and the WPL, by player, match, year or category. The index is built for
+browser-side search, so the whole catalogue ships with the page and nothing needs a
+server to answer a query.
+
+**[Where is Cricket](https://whereiscricket.com)** answers which television channel and
+which streaming service carries a given match, for viewers in India, the USA, the UK,
+Australia, Canada, Germany and France. Every card carries the source it was checked
+against and the date it was last checked, because a stale rights answer is worse than
+no answer.
 
 ## How I work
 
